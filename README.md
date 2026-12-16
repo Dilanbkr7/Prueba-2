@@ -285,21 +285,6 @@ Las políticas abiertas de Supabase utilizadas para las pruebas permiten operaci
 - No desplegar las políticas abiertas en producción.
 - No considerar las alertas como un mecanismo certificado de emergencia.
 
-La detección de caídas es experimental y puede producir falsos positivos o no detectar determinados incidentes.
-
-**Rescate Andino no sustituye los protocolos oficiales de rescate, los equipos de seguridad ni los sistemas profesionales de emergencia.**
-
-## 🗺️ Próximas mejoras
-
-- Sincronización de emergencias en tiempo real.
-- Compartición de coordenadas entre participantes.
-- Mapa interactivo para el rescatista.
-- Chat de comunicación.
-- Información meteorológica.
-- Historial persistente de eventos.
-- Mejoras en la precisión de detección.
-- Autenticación y políticas de seguridad para una futura versión de producción.
-
 ## 👨‍💻 Autor
 
 **Dilan Obando**
@@ -307,12 +292,6 @@ La detección de caídas es experimental y puede producir falsos positivos o no 
 Desarrollo de software · Flutter · Dart · Backend
 
 GitHub: [@Dilanbkr7](https://github.com/Dilanbkr7)
-
-## 📄 Licencia
-
-Proyecto desarrollado con fines académicos y educativos.
-
----
 
 <p align="center">
   <strong>RESCATE ANDINO</strong><br/>
